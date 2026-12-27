@@ -60,5 +60,4 @@
 - **Backend:** FastAPI, Node.js
 - **Hardware:** Arduino Uno, Arduino LilyPad
 
-<p align="left"><img src="https://github-readme-stats.vercel.app/api/top-langs?username=ai-haris&show_icons=true&locale=en&layout=compact&theme=dark" alt="Most used languages" /></p>
 <p align="left"><img src="https://github-readme-streak-stats.herokuapp.com/?user=ai-haris&theme=dark" alt="GitHub contributions" /></p>
